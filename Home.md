@@ -1,3 +1,8 @@
+André Araujo Cizotti || RA: 10409439
+
+Samuel Lopes || RA: 10403767
+
+
 # Enunciado: 
 
 ![image](https://github.com/andreczz/proj-2-SO/assets/145213573/6318e2e1-9256-41cf-9661-69412159393a)
