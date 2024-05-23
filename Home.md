@@ -9,10 +9,10 @@ Samuel Lopes || RA: 10403767
 
 ## Código:
 
-#include<stdlib.h>
-#include<stdio.h>
+    #include<stdlib.h>
+    #include<stdio.h>
 
-int main(){
+    int main(){
     int n, c, m, s, t, ca, v;
     char a, d;
     a = '4';
